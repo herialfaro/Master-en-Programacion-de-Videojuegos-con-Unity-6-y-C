@@ -17,9 +17,11 @@ MonoBehaviour:
   description: 
   preview: {fileID: 0}
   dependencies:
+  - dependency: {fileID: 2100000, guid: d2217df9474ca7c4ea2fdb18e581062a, type: 2}
+    instantiationMode: 0
   - dependency: {fileID: 3106590543468675276, guid: 7a4ccf81c50ff7b43848073ade28ac62, type: 3}
     instantiationMode: 0
-  - dependency: {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - dependency: {fileID: 2100000, guid: 2387069a1104b4f4a854f9225dc93c1d, type: 2}
     instantiationMode: 0
   templatePipeline: {fileID: 0}
   badge: {fileID: 0}
