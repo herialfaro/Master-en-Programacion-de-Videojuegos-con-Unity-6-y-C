@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 3375331608812167473}
   - component: {fileID: 5452147852499635596}
   - component: {fileID: 6472267437819908819}
-  - component: {fileID: 8531201255942882106}
+  - component: {fileID: 4944245238515753466}
   m_Layer: 0
   m_Name: Sphere
   m_TagString: Untagged
@@ -29,7 +29,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 5, y: 5, z: 5}
+  m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
@@ -90,7 +90,7 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!135 &8531201255942882106
+--- !u!135 &4944245238515753466
 SphereCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
