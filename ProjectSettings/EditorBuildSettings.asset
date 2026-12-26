@@ -6,7 +6,7 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Curso/Seccion_9_PRACTICA_2_Prototipando_Videojuego_3D_Unity_2021/Untitled.unity
+    path: Assets/Curso/Seccion 9/Scenes/3P.unity
     guid: b4fbac0d334da944893aef5674bc0a29
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
